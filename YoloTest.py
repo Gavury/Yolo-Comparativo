@@ -117,7 +117,7 @@ if __name__ == "__main__":
 
     if resultado_cpu and resultado_gpu:
         print("-" * 40)
-        print("📊 RELATÓRIO DE DESEMPENHO: CPU vs GPU")
+        print(" RELATÓRIO DE DESEMPENHO: CPU vs GPU")
         print("-" * 40)
         print(f"Total de pessoas contadas: {resultado_cpu['total_pessoas']}")
         print("\n[CPU]")
@@ -130,4 +130,4 @@ if __name__ == "__main__":
         
         aceleracao = resultado_gpu['fps'] / resultado_cpu['fps']
         print("-" * 40)
-        print(f"🚀 A GPU foi aproximadamente {aceleracao:.2f}x mais rápida que a CPU.")
+        print(f" A GPU foi aproximadamente {aceleracao:.2f}x mais rápida que a CPU.")
